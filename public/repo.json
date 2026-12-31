@@ -14,5 +14,6 @@
    "sha256": "fa542fde9f9dd35a5033c448bf27ddcb7baaec8ef2ccb8c1dc66cf148ec28419",
    "icon": "icons/com.danperks.atraipp.png"
   }
- ]
+ ],
+ "icon": "icon.png"
 }
