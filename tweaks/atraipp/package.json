@@ -1,0 +1,20 @@
+{
+  "id": "com.danperks.atraipp",
+  "name": "atrai++",
+  "version": "1.0",
+  "author": "Dan Perks, after Atria by ren7995 / CySxL / moderntweaks",
+  "description": "Moveable page labels and a blur/alpha background behind your home screen icon pages. A JavaScript port of Atria's label and background features for jinsb.",
+  "section": "Home Screen",
+  "only": "duo",
+  "prefs": [
+    { "key": "enabled", "title": "Enabled", "kind": "switch", "default": true },
+    { "key": "showLabel", "title": "Show page label", "kind": "switch", "default": true },
+    { "key": "labelText", "title": "Label text (%d = page)", "kind": "text", "default": "%d" },
+    { "key": "labelX", "title": "Label X offset", "kind": "slider", "default": 0, "min": -300, "max": 300, "step": 1 },
+    { "key": "labelY", "title": "Label Y offset", "kind": "slider", "default": 40, "min": -300, "max": 300, "step": 1 },
+    { "key": "labelSize", "title": "Label font size", "kind": "slider", "default": 18, "min": 8, "max": 60, "step": 1 },
+    { "key": "showBackground", "title": "Show page background", "kind": "switch", "default": false },
+    { "key": "backgroundAlpha", "title": "Background alpha", "kind": "slider", "default": 0.3, "min": 0, "max": 1, "step": 0.05 },
+    { "kind": "note", "title": "Label offsets are in points from the centre of the page. Background fills the whole icon page." }
+  ]
+}
